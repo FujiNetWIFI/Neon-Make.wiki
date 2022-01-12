@@ -2,10 +2,40 @@ Welcome to the Neon-Make wiki!
 
 # What is Neon?
 
+Neon is a document reader that can read formatted files from any Atari device (including the FujiNet N: device to load Neon documents across HTTP) and display them on the Atari device. These files can take advantage of all Atari graphics modes and DLIs.
 
-# Building Neon-Make
+### Document types
 
-# Building Neon-Read
+* MYFILE.ADF - the plain text source file that edited and used as input to neon-make
+* MYFILE.DOC - the binary file that is read by neon-read (the client on your Atari)
+
+# Neon-Make
+
+## Building
+
+## Using it to create DOC files
+
+
+# Neon-Read
+
+## Building
+
+## Using
+
+INDEX.DOC 
+
+### Error codes
+```
+0   None
+1   File Error
+2   Command/Syntax Error
+3   Out of Memory
+4   Out of Databank IDs
+5   Attribute/Syntax Error
+6   Value Error
+7   Format Errors
+```
+
 
 
 # Creating ADF Source Files
