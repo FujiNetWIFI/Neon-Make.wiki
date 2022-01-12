@@ -6,8 +6,8 @@ Neon is a document reader that can read formatted files from any Atari device (i
 
 ### Document types
 
-* MYFILE.DOC - the plain text source file that edited and used as input to neon-make
-* MYFILE.ADF- the binary file that is read by neon-read (the client on your Atari)
+* MYFILE.ADF - the plain text source file that edited and used as input to neon-make
+* MYFILE.DOC- the binary file that is created by neon-make, and then read by neon-read (the client on your Atari)
 
 ADF stands for Atari Document Format. DOC stands for Document.
 
@@ -18,7 +18,7 @@ ADF stands for Atari Document Format. DOC stands for Document.
 Neon-Make is the creator component of neon, written in c# as a .netcore application. It takes a input the DOC files that have been created by you in a text editor and outputs a binary ADF file. The ADF files can be moved to a web server for remote retreival or they can be put onto SD or floppy disks for local viewing my the neon-read Atari application.
 
 ### Steps to build and use Neon-Make
-In this example, setup and building on a Ubuntu Linux system will be use.
+In this example, setup and building on a Ubuntu Linux system will be used.
 
 * install .netcore
 * pull source
